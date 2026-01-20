@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Weather App</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; color: hsl(228, 45%, 44%); }
+    .attribution a { color: white; text-decoration: none; }
+  </style>
+</head>
+<body style="background-color: hsl(243, 96%, 9%);">
+  <div class="container">
+    <div class="nav-container">
+      <div class="logo-container">
+        <img src="assets/images/logo.svg" alt="Logo">
+      </div>
+
+      <div class="custom-select">
+      <div class="select-box" id="selectBox"><img class="icon-unit" src="assets/images/icon-units.svg" alt="">Units <img class="dropdown" src="assets/images/icon-dropdown.svg" alt=""> </div>
+        <div class="options" id="optionsList">
+            <label><input type="checkbox" value="Units">Units</label>
+            <label><input type="checkbox" value="Switch">Switch to Imperial</label>
+            <optgroup label="Temperature"></optgroup>
+            <label><input type="checkbox" value="Celsius"> Celsius (&deg;C)</label>
+            <label><input type="checkbox" value="Fahrenheit"> Fahrenheit (&deg;F)</label>
+            <optgroup label="Wind Speed"></optgroup>
+            <label><input type="checkbox" value="km/h"> km/h</label>
+            <label><input type="checkbox" value="mph"> mph</label>
+            <optgroup label="Precipitation"></optgroup>
+            <label><input type="checkbox" value="Millimeters">Millimeters</label>
+            <label><input type="checkbox" value="Inches">Inches</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="title">
+      <h1> How's the sky looking today?</h1>
+      <div class="search">
+        <div class="search-container">
+          <input id="search" type="search" placeholder="Search for a place..."><span><img class="icon-search" src="assets/images/icon-search.svg" alt=""></span>
+          
+        </div>
+        <button class="search-btn">Search</button>
+      </div>
+      
+
+        <div class="dashboard">
+          <!-- Left: Main Weather -->
+          <!-- <div> -->
+            <div class="main-card">
+              <div class="location-section">
+                <div>
+                  <h2 class="state-name">Berlin, </h2><h2 class="country-name">Germany</h2>
+                  <p class="date">Tuesday, October 4, 2025</p>
+                </div>
+                <div class="temp"><img style="width: 100px;" src="assets/images/icon-sunny.webp" alt=""><span class="temperature">68°</span><span class="temp_unit"></span> </div>
+              </div>
+
+
+              <div class="weather-stats">
+                <div class="stat">Feels Like<br><span class="temp-feeslike"></span><span class="temp-feeslike-unit"></span></div>
+                <div class="stat">Humidity<br><span class="humidity"></span><span id="humidity_unit"></span></div>
+                <div class="stat">Wind<br><span class="wind"></span><span class="wind_unit"></span></div>
+                <div class="stat">Precip<br><span class="precip"></span> <span class="precip_unit"></span></div>
+              </div>
+
+              <h2 class="d-forecast">Daily Forecast</h2>
+              <div class="daily-forecast">
+
+              </div>
+            <!-- </div> -->
+          </div>
+
+          <!-- Right: Hourly Forecast -->
+          <div class="hourly">
+            <div class="hourly-subheading">
+              <h3>Hourly Forecast</h3>
+              <div class="unit">
+                <select class="selection" name="" id="">
+                  <option value="">select weekday</option>
+                  <option value="monday">Monday</option>
+                  <option class="tuesday" value="tuesday">Tuesday</option>
+                  <option value="wednesday">Wednesday</option>
+                  <option value="thursday">Thursday</option>
+                  <option value="friday">Friday</option>
+                  <option value="saturday">Saturday</option>
+                  <option value="sunday">Sunday</option>
+                </select>
+                <img class="dropdown-week" src="assets/images/icon-dropdown.svg" alt="">
+              </div>
+            </div>
+            
+            <div class="hourly-forcast"></div>
+          </div>
+        </div>
+    </div>
+  </div>
+
+
+  <div class="attribution">
+    Challenge by Frontend Mentor. 
+    Coded by <a href="http://oluwamighty.github.io/portfolio/">Ojo Azeez Olawale</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
